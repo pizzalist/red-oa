@@ -1,0 +1,23 @@
+# Python 3.11
+requests>=2.31
+httpx>=0.27
+aiohttp>=3.9         # 01_collect_oa/search2beta.py (async USPTO queries)
+pandas>=2.0
+pillow>=10.0
+python-dotenv>=1.0   # loads REDOA_ENV_FILE into the environment
+pymupdf>=1.24        # drawing PDF -> page images
+pdf2image>=1.17      # 03_build_drawings/ocr_non_sepc.py (needs poppler)
+pytesseract>=0.3.10  # figure-label OCR (needs the tesseract binary)
+opencv-python>=4.9   # 03_build_drawings/extract_fig_crops.py
+lxml>=5.0            # figure-segmentation annotations
+tqdm>=4.66
+
+# 02_extract_citations — local LLM with schema-constrained decoding
+torch>=2.2
+transformers>=4.44
+pydantic>=2.6
+lm-format-enforcer>=0.10
+
+# 03_build_drawings/mapping_fig_caption_llm.py — caption matching via an LLM
+langchain-openai>=0.1
+tiktoken>=0.7

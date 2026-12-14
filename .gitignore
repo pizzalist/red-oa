@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# API keys (read from the environment; see README.md)
+.env
+
+# Everything the scripts compute from the benchmark
+/fp32_caches/
+/caches/
+/results/
+/work/
+
+# The LLM attributes are hosted with the dataset (see README.md), not
+# committed here.
+/preload/

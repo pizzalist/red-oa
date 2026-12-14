@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# API keys (read from the environment; see README.md)
+.env
+
+# Drawings — hosted separately, extracted here
+/oa-102-pair/
+/oa-103-pair/
+/pools/
+
+# Pipeline intermediates
+/work/
+/oa_text/

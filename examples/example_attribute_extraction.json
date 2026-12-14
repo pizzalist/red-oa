@@ -1,0 +1,22 @@
+{
+  "_comment": "One real entry from the shipped attribute cache (query_102_claude-sonnet-4-6_attributes.pkl). Each design is decomposed into named attributes; every attribute string is encoded separately by the CLIP text encoder and becomes one token on the text side of DALI. The prompt that produced this is extraction/llm_prompt.py.",
+  "model": "claude-sonnet-4-6",
+  "application_number": "29207480",
+  "extraction": {
+    "category": "mesh basket (portion of surface design)",
+    "attributes": {
+      "overall_form": "Rectangular panel form with slightly wider horizontal dimension than vertical, representing a portion of a mesh basket surface as claimed in the design.",
+      "front_surface_texture": "Uniform, continuous diamond/rhombus-shaped mesh pattern covering the entire front face, with small repeating openings arranged in a consistent diagonal grid across the full surface area.",
+      "rear_surface_texture": "Substantially identical to the front view, featuring the same uniform diamond/rhombus-shaped mesh pattern across the entire rear face.",
+      "top_surface": "Approximately square in plan view with uniformly rounded corners, covered entirely by the same continuous diamond/rhombus-shaped mesh pattern with no interruptions or additional features.",
+      "bottom_surface": "Approximately square in plan view with uniformly rounded corners, covered entirely by the same continuous diamond/rhombus-shaped mesh pattern, visually identical to the top surface.",
+      "right_side_surface": "Narrow rectangular profile, substantially identical to the left side, covered by the same continuous diamond/rhombus-shaped mesh pattern extending across the full side face.",
+      "left_side_surface": "Substantially identical to the right side view, narrow rectangular profile with the same continuous diamond/rhombus-shaped mesh pattern.",
+      "top_opening_cutout": "A large, centrally positioned, upwardly open semicircular or U-shaped cutout visible at the upper portion of the front view, indicated by a dashed boundary line, representing an excluded or unclaimed portion of the design.",
+      "mesh_pattern_unit": "Individual mesh openings are small diamond/rhombus shapes arranged in a repeating, uniformly spaced diagonal grid pattern that is consistent in scale and orientation across all visible surfaces.",
+      "corner_profile": "The top and bottom plan views show uniformly rounded corners on all four corners of the square panel, with a consistent and moderate radius of curvature.",
+      "boundary_indication": "Dashed lines are used throughout all views to indicate the boundaries of the claimed design portion, distinguishing the claimed mesh surface area from unclaimed structural or environmental context."
+    }
+  },
+  "embedding_note": "attribute_embedding in the pkl holds one CLIP text vector per attribute; omitted here."
+}

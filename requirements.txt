@@ -1,0 +1,11 @@
+# Python 3.11
+# Install torch matching your CUDA driver first, e.g.:
+#   pip install torch==2.4.1 --index-url https://download.pytorch.org/whl/cu121
+torch==2.4.1
+open_clip_torch==3.3.0
+numpy>=1.26,<2
+pillow>=10.0
+tqdm>=4.66
+
+# Attribute extraction (only needed to regenerate design attributes)
+httpx>=0.27

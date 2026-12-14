@@ -1,0 +1,1322 @@
+{
+  "hasRej102": {
+    "29625955": {
+      "nationalClass": "D11",
+      "nationalSubclass": "D003000"
+    },
+    "29528550": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29282425": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D496000"
+    },
+    "29835117": {
+      "nationalClass": "D23",
+      "nationalSubclass": "D365000"
+    },
+    "29539267": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D485000"
+    },
+    "35502390": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D703000"
+    },
+    "35516292": {
+      "nationalClass": "D21",
+      "nationalSubclass": "D799100"
+    },
+    "29763306": {
+      "nationalClass": "D19",
+      "nationalSubclass": "D075000"
+    },
+    "29926764": {
+      "nationalClass": "D23",
+      "nationalSubclass": "D238000"
+    },
+    "35510432": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29681651": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D509000"
+    },
+    "29637220": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D980000"
+    },
+    "29430950": {
+      "nationalClass": "D13",
+      "nationalSubclass": "D107000"
+    },
+    "29328666": {
+      "nationalClass": "D16",
+      "nationalSubclass": "D300000"
+    },
+    "29440007": {
+      "nationalClass": "D24",
+      "nationalSubclass": "D170000"
+    },
+    "29529393": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D138000"
+    },
+    "29438587": {
+      "nationalClass": "D12",
+      "nationalSubclass": "D177000"
+    },
+    "35502025": {
+      "nationalClass": "D11",
+      "nationalSubclass": "D089000"
+    },
+    "35500135": {
+      "nationalClass": "D03",
+      "nationalSubclass": "D018000"
+    },
+    "29646459": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D138000"
+    },
+    "29662188": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D486000"
+    },
+    "29630321": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D396200"
+    },
+    "29528560": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "35511602": {
+      "nationalClass": "D24",
+      "nationalSubclass": "D189000"
+    },
+    "29569960": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "35504252": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D346000"
+    },
+    "29512886": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D129000"
+    },
+    "29657006": {
+      "nationalClass": "D08",
+      "nationalSubclass": "D019000"
+    },
+    "29873698": {
+      "nationalClass": "D23",
+      "nationalSubclass": "D213000"
+    },
+    "29589742": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29550922": {
+      "nationalClass": "D19",
+      "nationalSubclass": "D199000"
+    },
+    "29397939": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D882000"
+    },
+    "35502201": {
+      "nationalClass": "D06",
+      "nationalSubclass": "D691000"
+    },
+    "29523463": {
+      "nationalClass": "D23",
+      "nationalSubclass": "D266000"
+    },
+    "29453949": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D138000"
+    },
+    "29434700": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D451000"
+    },
+    "35502868": {
+      "nationalClass": "D12",
+      "nationalSubclass": "D169000"
+    },
+    "35507445": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D250000"
+    },
+    "35501799": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D432000"
+    },
+    "29286504": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D496000"
+    },
+    "29735122": {
+      "nationalClass": "D08",
+      "nationalSubclass": "D387000"
+    },
+    "29654967": {
+      "nationalClass": "D11",
+      "nationalSubclass": "D157000"
+    },
+    "29613845": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D741000"
+    },
+    "29701818": {
+      "nationalClass": "D19",
+      "nationalSubclass": "D113000"
+    },
+    "29601983": {
+      "nationalClass": "D24",
+      "nationalSubclass": "D124000"
+    },
+    "29645874": {
+      "nationalClass": "D03",
+      "nationalSubclass": "D018000"
+    },
+    "35506045": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D602000"
+    },
+    "35506672": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29580893": {
+      "nationalClass": "D01",
+      "nationalSubclass": "D106000"
+    },
+    "29628138": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29620417": {
+      "nationalClass": "D23",
+      "nationalSubclass": "D308000"
+    },
+    "29598857": {
+      "nationalClass": "D21",
+      "nationalSubclass": "D739000"
+    },
+    "35507367": {
+      "nationalClass": "D15",
+      "nationalSubclass": "D012000"
+    },
+    "29887564": {
+      "nationalClass": "D19",
+      "nationalSubclass": "D001000"
+    },
+    "29631192": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D223000"
+    },
+    "29406676": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D489000"
+    },
+    "29538068": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D509000"
+    },
+    "35512549": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D496000"
+    },
+    "35513256": {
+      "nationalClass": "D03",
+      "nationalSubclass": "D249000"
+    },
+    "35508215": {
+      "nationalClass": "D26",
+      "nationalSubclass": "D080000"
+    },
+    "35518469": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D485000"
+    },
+    "29593250": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D891000"
+    },
+    "29645824": {
+      "nationalClass": "D15",
+      "nationalSubclass": "D199000"
+    },
+    "29727423": {
+      "nationalClass": "D08",
+      "nationalSubclass": "D382000"
+    },
+    "29766154": {
+      "nationalClass": "D13",
+      "nationalSubclass": "D171000"
+    },
+    "35517496": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D865000"
+    },
+    "35504439": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D500000"
+    },
+    "29600393": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "35502274": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D504000"
+    },
+    "29424748": {
+      "nationalClass": "D32",
+      "nationalSubclass": "D003000"
+    },
+    "29619944": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D485000"
+    },
+    "35508984": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29536824": {
+      "nationalClass": "D21",
+      "nationalSubclass": "D369000"
+    },
+    "29291741": {
+      "nationalClass": "D24",
+      "nationalSubclass": "D190000"
+    },
+    "29645762": {
+      "nationalClass": "D08",
+      "nationalSubclass": "D107000"
+    },
+    "29289124": {
+      "nationalClass": "D26",
+      "nationalSubclass": "D138000"
+    },
+    "35516800": {
+      "nationalClass": "D25",
+      "nationalSubclass": "D016000"
+    },
+    "29459167": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D434000"
+    },
+    "29556716": {
+      "nationalClass": "D19",
+      "nationalSubclass": "D113000"
+    },
+    "29480024": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D230000"
+    },
+    "29985853": {
+      "nationalClass": "D16",
+      "nationalSubclass": "D230000"
+    },
+    "29361525": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D488000"
+    },
+    "29609772": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D825000"
+    },
+    "29538064": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D509000"
+    },
+    "35501314": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D230000"
+    },
+    "29572166": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "35515402": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D946000"
+    },
+    "29506402": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D341000"
+    },
+    "35514338": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D984000"
+    },
+    "29532921": {
+      "nationalClass": "D08",
+      "nationalSubclass": "D370000"
+    },
+    "35505386": {
+      "nationalClass": "D14",
+      "nationalSubclass": "1380AA"
+    },
+    "29556717": {
+      "nationalClass": "D19",
+      "nationalSubclass": "D113000"
+    },
+    "29620418": {
+      "nationalClass": "D23",
+      "nationalSubclass": "D308000"
+    },
+    "35512181": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29718956": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29469731": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D728000"
+    },
+    "29456856": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D485000"
+    },
+    "29441399": {
+      "nationalClass": "D32",
+      "nationalSubclass": "D006000"
+    },
+    "35506018": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D602000"
+    },
+    "35506414": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    }
+  },
+  "hasRej103": {
+    "35502863": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D502000"
+    },
+    "35507392": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29882620": {
+      "nationalClass": "D23",
+      "nationalSubclass": "D225000"
+    },
+    "29625955": {
+      "nationalClass": "D11",
+      "nationalSubclass": "D003000"
+    },
+    "35510202": {
+      "nationalClass": "D25",
+      "nationalSubclass": "D142000"
+    },
+    "29842925": {
+      "nationalClass": "D30",
+      "nationalSubclass": "D118000"
+    },
+    "29286074": {
+      "nationalClass": "D08",
+      "nationalSubclass": "D020000"
+    },
+    "35514815": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D306000"
+    },
+    "29388220": {
+      "nationalClass": "D04",
+      "nationalSubclass": "D104000"
+    },
+    "29282425": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D496000"
+    },
+    "29513060": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29703549": {
+      "nationalClass": "D08",
+      "nationalSubclass": "D354000"
+    },
+    "29391503": {
+      "nationalClass": "D32",
+      "nationalSubclass": "D006000"
+    },
+    "29636860": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "35502036": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D560000"
+    },
+    "35517232": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D690000"
+    },
+    "35505155": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D587000"
+    },
+    "29763306": {
+      "nationalClass": "D19",
+      "nationalSubclass": "D075000"
+    },
+    "29714366": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D454000"
+    },
+    "35513607": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D039000"
+    },
+    "29542898": {
+      "nationalClass": "D23",
+      "nationalSubclass": "D266000"
+    },
+    "35512828": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29657789": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D486000"
+    },
+    "29926764": {
+      "nationalClass": "D23",
+      "nationalSubclass": "D238000"
+    },
+    "29453820": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D344000"
+    },
+    "29773936": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D879000"
+    },
+    "35510093": {
+      "nationalClass": "D25",
+      "nationalSubclass": "D142000"
+    },
+    "29676074": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D504000"
+    },
+    "29437378": {
+      "nationalClass": "D19",
+      "nationalSubclass": "D052000"
+    },
+    "29681651": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D509000"
+    },
+    "35510517": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D315000"
+    },
+    "29744595": {
+      "nationalClass": "D32",
+      "nationalSubclass": "D041000"
+    },
+    "35519605": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D489000"
+    },
+    "29580050": {
+      "nationalClass": "D25",
+      "nationalSubclass": "D127000"
+    },
+    "35513823": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D561000"
+    },
+    "29327605": {
+      "nationalClass": "D21",
+      "nationalSubclass": "D736000"
+    },
+    "35513229": {
+      "nationalClass": "D28",
+      "nationalSubclass": "D038000"
+    },
+    "29523006": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29440007": {
+      "nationalClass": "D24",
+      "nationalSubclass": "D170000"
+    },
+    "35516135": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D205000"
+    },
+    "29838770": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D488000"
+    },
+    "29662497": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D485000"
+    },
+    "29529393": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D138000"
+    },
+    "35513518": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D750000"
+    },
+    "29435071": {
+      "nationalClass": "D24",
+      "nationalSubclass": "D223000"
+    },
+    "35502025": {
+      "nationalClass": "D11",
+      "nationalSubclass": "D089000"
+    },
+    "35507727": {
+      "nationalClass": "D14",
+      "nationalSubclass": "13800C"
+    },
+    "29693336": {
+      "nationalClass": "D12",
+      "nationalSubclass": "D223000"
+    },
+    "29423601": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D486000"
+    },
+    "29354992": {
+      "nationalClass": "D13",
+      "nationalSubclass": "D171000"
+    },
+    "29537392": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D485000"
+    },
+    "29528560": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "35517533": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D433000"
+    },
+    "35500656": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D420000"
+    },
+    "35504252": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D346000"
+    },
+    "29580043": {
+      "nationalClass": "D25",
+      "nationalSubclass": "D127000"
+    },
+    "29657006": {
+      "nationalClass": "D08",
+      "nationalSubclass": "D019000"
+    },
+    "29337180": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D570000"
+    },
+    "35512829": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "35503664": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D348000"
+    },
+    "29628681": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "35512823": {
+      "nationalClass": "D23",
+      "nationalSubclass": "D290000"
+    },
+    "35509835": {
+      "nationalClass": "D14",
+      "nationalSubclass": "13800G"
+    },
+    "29552011": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D488000"
+    },
+    "29555873": {
+      "nationalClass": "D25",
+      "nationalSubclass": "D126000"
+    },
+    "29593254": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D488000"
+    },
+    "29686094": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D537000"
+    },
+    "29550922": {
+      "nationalClass": "D19",
+      "nationalSubclass": "D199000"
+    },
+    "29547563": {
+      "nationalClass": "D13",
+      "nationalSubclass": "D139300"
+    },
+    "29397939": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D882000"
+    },
+    "35502201": {
+      "nationalClass": "D06",
+      "nationalSubclass": "D691000"
+    },
+    "29523463": {
+      "nationalClass": "D23",
+      "nationalSubclass": "D266000"
+    },
+    "35516274": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D544000"
+    },
+    "29434863": {
+      "nationalClass": "D01",
+      "nationalSubclass": "D106000"
+    },
+    "29616055": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29714586": {
+      "nationalClass": "D13",
+      "nationalSubclass": "D107000"
+    },
+    "29303092": {
+      "nationalClass": "D26",
+      "nationalSubclass": "D076000"
+    },
+    "29453949": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D138000"
+    },
+    "29962951": {
+      "nationalClass": "D23",
+      "nationalSubclass": "D366000"
+    },
+    "29443348": {
+      "nationalClass": "D14",
+      "nationalSubclass": "13800G"
+    },
+    "29563425": {
+      "nationalClass": "D14",
+      "nationalSubclass": "1380AB"
+    },
+    "35507445": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D250000"
+    },
+    "29235740": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D492000"
+    },
+    "29530194": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D486000"
+    },
+    "35506479": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29286504": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D496000"
+    },
+    "29563437": {
+      "nationalClass": "D14",
+      "nationalSubclass": "1380AB"
+    },
+    "29459168": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D434000"
+    },
+    "29613845": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D741000"
+    },
+    "29560199": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "35519417": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D549000"
+    },
+    "29630586": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D526000"
+    },
+    "29601983": {
+      "nationalClass": "D24",
+      "nationalSubclass": "D124000"
+    },
+    "35501150": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D387000"
+    },
+    "29645874": {
+      "nationalClass": "D03",
+      "nationalSubclass": "D018000"
+    },
+    "35506045": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D602000"
+    },
+    "29485897": {
+      "nationalClass": "D28",
+      "nationalSubclass": "D085000"
+    },
+    "35521506": {
+      "nationalClass": "D30",
+      "nationalSubclass": "D129000"
+    },
+    "29597810": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D248000"
+    },
+    "35513728": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D485000"
+    },
+    "35509294": {
+      "nationalClass": "D28",
+      "nationalSubclass": "D048000"
+    },
+    "29547562": {
+      "nationalClass": "D13",
+      "nationalSubclass": "D139300"
+    },
+    "29585096": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "35510144": {
+      "nationalClass": "D25",
+      "nationalSubclass": "D138000"
+    },
+    "35511561": {
+      "nationalClass": "D06",
+      "nationalSubclass": "D542000"
+    },
+    "29739356": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29753661": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D737000"
+    },
+    "29653074": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D999000"
+    },
+    "29620417": {
+      "nationalClass": "D23",
+      "nationalSubclass": "D308000"
+    },
+    "29556718": {
+      "nationalClass": "D19",
+      "nationalSubclass": "D113000"
+    },
+    "29420943": {
+      "nationalClass": "D21",
+      "nationalSubclass": "D779000"
+    },
+    "29503817": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29605102": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D488000"
+    },
+    "29561233": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "35518657": {
+      "nationalClass": "D01",
+      "nationalSubclass": "D199000"
+    },
+    "35501578": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D545000"
+    },
+    "35507367": {
+      "nationalClass": "D15",
+      "nationalSubclass": "D012000"
+    },
+    "29722969": {
+      "nationalClass": "D08",
+      "nationalSubclass": "D014000"
+    },
+    "35509817": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D128000"
+    },
+    "29841945": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D488000"
+    },
+    "29631192": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D223000"
+    },
+    "35512923": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D831000"
+    },
+    "29653815": {
+      "nationalClass": "D28",
+      "nationalSubclass": "D021000"
+    },
+    "35510153": {
+      "nationalClass": "D25",
+      "nationalSubclass": "D142000"
+    },
+    "29500204": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "35513256": {
+      "nationalClass": "D03",
+      "nationalSubclass": "D249000"
+    },
+    "29630613": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "35515539": {
+      "nationalClass": "D06",
+      "nationalSubclass": "D603000"
+    },
+    "29662181": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D486000"
+    },
+    "35508330": {
+      "nationalClass": "D23",
+      "nationalSubclass": "D207000"
+    },
+    "35520798": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D529000"
+    },
+    "35500996": {
+      "nationalClass": "D19",
+      "nationalSubclass": "D186000"
+    },
+    "29552012": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D488000"
+    },
+    "35512820": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29580322": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D504000"
+    },
+    "29537376": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D485000"
+    },
+    "29501098": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29654559": {
+      "nationalClass": "D32",
+      "nationalSubclass": "D040000"
+    },
+    "29455071": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D448000"
+    },
+    "35519253": {
+      "nationalClass": "D06",
+      "nationalSubclass": "D381000"
+    },
+    "29670706": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29405306": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D392100"
+    },
+    "29608156": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "35512394": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D039000"
+    },
+    "29583016": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "35517268": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D485000"
+    },
+    "29766154": {
+      "nationalClass": "D13",
+      "nationalSubclass": "D171000"
+    },
+    "35505402": {
+      "nationalClass": "D14",
+      "nationalSubclass": "13800R"
+    },
+    "35504439": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D500000"
+    },
+    "35522953": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D300000"
+    },
+    "35502274": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D504000"
+    },
+    "29308099": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D519000"
+    },
+    "35513908": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D750000"
+    },
+    "29341299": {
+      "nationalClass": "D27",
+      "nationalSubclass": "D189000"
+    },
+    "29630863": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D414000"
+    },
+    "29631197": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D223000"
+    },
+    "29558156": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D341000"
+    },
+    "35502435": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D447000"
+    },
+    "29599083": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D485000"
+    },
+    "29733310": {
+      "nationalClass": "D32",
+      "nationalSubclass": "D052000"
+    },
+    "35513187": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D391000"
+    },
+    "35520845": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D529000"
+    },
+    "35510112": {
+      "nationalClass": "D25",
+      "nationalSubclass": "D138000"
+    },
+    "29669031": {
+      "nationalClass": "D08",
+      "nationalSubclass": "D387000"
+    },
+    "35510713": {
+      "nationalClass": "D25",
+      "nationalSubclass": "D038100"
+    },
+    "29326054": {
+      "nationalClass": "D06",
+      "nationalSubclass": "D332000"
+    },
+    "35512821": {
+      "nationalClass": "D23",
+      "nationalSubclass": "D290000"
+    },
+    "29518916": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D485000"
+    },
+    "29692374": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29492620": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29501104": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29563416": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D138000"
+    },
+    "29631265": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D223000"
+    },
+    "29601311": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D230000"
+    },
+    "29479723": {
+      "nationalClass": "D08",
+      "nationalSubclass": "D077000"
+    },
+    "35514809": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D306000"
+    },
+    "29368406": {
+      "nationalClass": "D24",
+      "nationalSubclass": "D192000"
+    },
+    "35507206": {
+      "nationalClass": "D06",
+      "nationalSubclass": "D603000"
+    },
+    "29289124": {
+      "nationalClass": "D26",
+      "nationalSubclass": "D138000"
+    },
+    "29546187": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D449000"
+    },
+    "35510183": {
+      "nationalClass": "D25",
+      "nationalSubclass": "D142000"
+    },
+    "29610634": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D980000"
+    },
+    "29556716": {
+      "nationalClass": "D19",
+      "nationalSubclass": "D113000"
+    },
+    "35519630": {
+      "nationalClass": "D28",
+      "nationalSubclass": "D090000"
+    },
+    "29480024": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D230000"
+    },
+    "35512987": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D030000"
+    },
+    "29532972": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29605271": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D488000"
+    },
+    "29677265": {
+      "nationalClass": "D19",
+      "nationalSubclass": "D086000"
+    },
+    "35508228": {
+      "nationalClass": "D06",
+      "nationalSubclass": "D602000"
+    },
+    "29553877": {
+      "nationalClass": "D03",
+      "nationalSubclass": "D304000"
+    },
+    "29609772": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D825000"
+    },
+    "29563721": {
+      "nationalClass": "D06",
+      "nationalSubclass": "D601000"
+    },
+    "29745829": {
+      "nationalClass": "D30",
+      "nationalSubclass": "D160000"
+    },
+    "29346074": {
+      "nationalClass": "D25",
+      "nationalSubclass": "D113000"
+    },
+    "29830349": {
+      "nationalClass": "D08",
+      "nationalSubclass": "D029000"
+    },
+    "29451872": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D742000"
+    },
+    "29506402": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D341000"
+    },
+    "29405358": {
+      "nationalClass": "D26",
+      "nationalSubclass": "D037000"
+    },
+    "35511836": {
+      "nationalClass": "D26",
+      "nationalSubclass": "D093000"
+    },
+    "29573599": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D418000"
+    },
+    "29770197": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D879000"
+    },
+    "29713128": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "35504504": {
+      "nationalClass": "D08",
+      "nationalSubclass": "D095000"
+    },
+    "35505386": {
+      "nationalClass": "D14",
+      "nationalSubclass": "1380AA"
+    },
+    "29566053": {
+      "nationalClass": "D06",
+      "nationalSubclass": "D588000"
+    },
+    "29306480": {
+      "nationalClass": "D25",
+      "nationalSubclass": "D048000"
+    },
+    "29556717": {
+      "nationalClass": "D19",
+      "nationalSubclass": "D113000"
+    },
+    "29620418": {
+      "nationalClass": "D23",
+      "nationalSubclass": "D308000"
+    },
+    "29328747": {
+      "nationalClass": "D25",
+      "nationalSubclass": "D113000"
+    },
+    "35505011": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D138000"
+    },
+    "29469731": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D728000"
+    },
+    "35505439": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D138000"
+    },
+    "29456856": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D485000"
+    },
+    "35513126": {
+      "nationalClass": "D06",
+      "nationalSubclass": "D335000"
+    },
+    "29384850": {
+      "nationalClass": "D13",
+      "nationalSubclass": "D168000"
+    },
+    "29503069": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D485000"
+    },
+    "29451660": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D485000"
+    },
+    "35513003": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D750000"
+    },
+    "35506018": {
+      "nationalClass": "D07",
+      "nationalSubclass": "D602000"
+    },
+    "29391819": {
+      "nationalClass": "D13",
+      "nationalSubclass": "D168000"
+    },
+    "35515205": {
+      "nationalClass": "D26",
+      "nationalSubclass": "D040000"
+    },
+    "35512895": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D447000"
+    },
+    "35506414": {
+      "nationalClass": "D10",
+      "nationalSubclass": "D10"
+    },
+    "29380791": {
+      "nationalClass": "D24",
+      "nationalSubclass": "D101000"
+    },
+    "35514903": {
+      "nationalClass": "D09",
+      "nationalSubclass": "D433000"
+    },
+    "29352130": {
+      "nationalClass": "D13",
+      "nationalSubclass": "D169000"
+    },
+    "35523023": {
+      "nationalClass": "D14",
+      "nationalSubclass": "D223000"
+    },
+    "29512546": {
+      "nationalClass": "D02",
+      "nationalSubclass": "D947000"
+    }
+  }
+}
