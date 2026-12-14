@@ -9,8 +9,8 @@
 
 **AAAI 2027**
 
-<a href="https://arxiv.org/abs/2612.18571"><img src="https://img.shields.io/badge/arXiv-2612.18571-b31b1b.svg?logo=arXiv" alt="arXiv"></a>
-<a href="https://huggingface.co/datasets/red-oa/red-oa"><img src="https://img.shields.io/badge/Benchmark-ReD--OA-ffcc4d?logo=huggingface&logoColor=white" alt="Benchmark"></a>
+<a href="https://arxiv.org/abs/2612.18571"><img src="https://img.shields.io/badge/arXiv-2612.18571-b31b1b.svg?logo=arXiv&logoColor=ff6b6b" alt="arXiv"></a>
+<a href="https://huggingface.co/datasets/red-oa/red-oa"><img src="https://img.shields.io/badge/Benchmark-ReD--OA-ffcc4d?logo=huggingface&logoColor=ffd21e" alt="Benchmark"></a>
 </div>
 
 Given a design patent application, rank prior patents by how likely an
